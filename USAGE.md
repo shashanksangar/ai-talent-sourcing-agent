@@ -10,7 +10,7 @@ pip install flask python-dotenv feedparser requests anthropic pyyaml
 ```
 
 ### Configuration
-Make sure `.env` file is configured with Tesla Bottlerocket credentials:
+Make sure `.env` file is configured with your own Anthropic API key:
 ```bash
 cat .env  # Should show ANTHROPIC credentials configured
 ```
@@ -261,9 +261,7 @@ results = orchestrator.find_and_evaluate_candidates(...)
 
 ### Environment Variables (.env)
 ```
-ANTHROPIC_VERTEX_BASE_URL=https://inference.bottlerocket.tesla.com/...
-ANTHROPIC_AUTH_TOKEN=your_token
-ANTHROPIC_VERTEX_PROJECT_ID=bottle-rocket-recruiting
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
 ```
 
 ### Config File (config.yaml)
@@ -288,7 +286,7 @@ python app.py --port 5001
 ```
 
 ### Claude API not responding?
-- Check `.env` for valid Bottlerocket credentials
+- Check `.env` for a valid ANTHROPIC_API_KEY
 - Verify network connectivity
 - Check logs in web console
 
