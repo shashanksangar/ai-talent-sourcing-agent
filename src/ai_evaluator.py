@@ -28,8 +28,7 @@ class AIEvaluator:
         
         # Initialize Anthropic client
         self.client = Anthropic(
-            api_key=self.config.get('anthropic_auth_token'),
-            base_url=self.config.get('anthropic_vertex_base_url')
+            api_key=self.config.get('anthropic_api_key')
         )
         
         self.model = self.config.get('model', 'claude-sonnet-4-5')
