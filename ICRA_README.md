@@ -279,8 +279,7 @@ This creates a professional markdown report with:
 
 1. Check `.env` file has valid Claude credentials:
    ```
-   ANTHROPIC_VERTEX_BASE_URL=https://...
-   ANTHROPIC_AUTH_TOKEN=your_token
+   ANTHROPIC_API_KEY=your_anthropic_api_key_here
    ```
 
 2. Verify `config.yaml` has AI evaluation enabled:
