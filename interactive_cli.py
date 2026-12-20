@@ -281,9 +281,8 @@ class InteractiveCLI:
         self.print_header("Configuration Settings")
         
         print("Current Configuration:")
-        print(f"  API Base URL: {os.getenv('ANTHROPIC_VERTEX_BASE_URL', '❌ Not configured')}")
+        print(f"  Anthropic API Key: {'configured' if os.getenv('ANTHROPIC_API_KEY') else 'not configured'}")
         print(f"  Claude Model: {os.getenv('ANTHROPIC_DEFAULT_SONNET_MODEL', 'claude-sonnet-4-5')}")
-        print(f"  Project ID: {os.getenv('ANTHROPIC_VERTEX_PROJECT_ID', '❌ Not configured')}")
         print()
         print("Configuration file: config.yaml")
         print("Environment file: .env")
