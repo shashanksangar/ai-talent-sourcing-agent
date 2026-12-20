@@ -45,6 +45,7 @@ class APIConfig:
     def _load_env_overrides(self):
         """Load environment variable overrides."""
         env_mapping = {
+            'ANTHROPIC_API_KEY': 'anthropic_api_key',
             'GITHUB_TOKEN': 'github_token',
             'LINKEDIN_TOKEN': 'linkedin_token',
             'ARXIV_EMAIL': 'arxiv_email',
