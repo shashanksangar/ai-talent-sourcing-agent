@@ -1,12 +1,11 @@
 # Configuration for AI Talent Sourcing Agent
 
-# AI Evaluation Configuration (Claude via Vertex AI)
+# AI Evaluation Configuration (Claude via Anthropic API)
 ai_evaluation:
   enabled: true
   model: claude-sonnet-4-5
   temperature: 0.5
   max_tokens: 2000
-  use_vertex_ai: true
   timeout: 60
 
 # Sourcing parameters
