@@ -176,6 +176,4 @@ if __name__ == "__main__":
     except Exception as e:
         logger.error(f"Error running examples: {e}")
         print("\nNote: To use Claude evaluation features, ensure:")
-        print("1. ANTHROPIC_VERTEX_BASE_URL is set in .env")
-        print("2. ANTHROPIC_AUTH_TOKEN is set in .env")
-        print("3. ANTHROPIC_VERTEX_PROJECT_ID is set in .env")
+        print("1. ANTHROPIC_API_KEY is set in .env (your own Anthropic API key)")
