@@ -39,7 +39,7 @@ results = orchestrator.find_and_evaluate_candidates(
 - ✅ **Web Dashboard** - Beautiful HTML/CSS interface with real-time results
 - ✅ **Intelligent Discovery** - Search across GitHub, ArXiv, LinkedIn
 - ✅ **AI Evaluation** - Claude Sonnet scores and ranks candidates
-- ✅ **Tesla Bottlerocket Integration** - Powered by GCP Vertex AI
+- ✅ **Anthropic API Integration** - Powered by Claude
 - ✅ **One-Click Export** - JSON results for reporting
 - ✅ **Result Caching** - View and manage past searches
 - ✅ **Track Latest Papers** - Monitor cutting-edge research relevant to your team
@@ -60,7 +60,7 @@ pip install flask anthropic requests python-dotenv feedparser pyyaml
 
 3. Configure credentials:
 ```bash
-# Copy example and add your Tesla Bottlerocket credentials
+# Copy example and add your own Anthropic API key
 cp .env.example .env
 nano .env  # Add your API tokens
 ```
@@ -140,9 +140,7 @@ python app.py
 
 ### Environment Variables (.env)
 ```
-ANTHROPIC_VERTEX_BASE_URL=https://inference.bottlerocket.tesla.com/...
-ANTHROPIC_AUTH_TOKEN=your_token_here
-ANTHROPIC_VERTEX_PROJECT_ID=bottle-rocket-recruiting
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
 ```
 
 ### Config File (config.yaml)
