@@ -49,7 +49,7 @@ authors = arxiv_client.search_icra_authors("end-to-end learning", year=2025)
 Enhanced candidate evaluation to prioritize ICRA authors:
 
 #### Updated System Prompt
-- Added Tesla Optimus context
+- Added Humanoid Robotics context
 - Defined scoring bonuses for ICRA authors
 - Prioritizes Foundation Models and End-to-End Learning
 
@@ -145,7 +145,7 @@ icra_authors = agent.find_icra_authors(
 # Step 2: Evaluate with AI (prioritizes ICRA)
 orchestrator = SourcingOrchestrator()
 job_requirements = {
-    "title": "Robotics ML Engineer - Tesla Optimus",
+    "title": "Robotics ML Engineer - Humanoid Robotics",
     "required_skills": ["Foundation Models", "End-to-End Learning"]
 }
 
@@ -220,7 +220,7 @@ for candidate in icra_authors:
 
 ## 🎯 Use Cases
 
-### 1. Tesla Optimus Recruitment
+### 1. Humanoid Robotics Recruitment
 
 **Find Foundation Model experts:**
 ```python
