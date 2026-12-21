@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Example: Finding ICRA Authors for Tesla Optimus Team
+Example: Finding ICRA Authors for Humanoid Robotics Team
 
 This example demonstrates how to:
 1. Search for ICRA 2025 authors working on Foundation Models
@@ -83,15 +83,15 @@ def example_icra_end_to_end_learning():
 def example_icra_with_ai_evaluation():
     """Example 3: Find and evaluate ICRA authors with AI prioritization."""
     print("\n" + "=" * 80)
-    print("Example 3: ICRA Authors + AI Evaluation (Tesla Optimus Prioritization)")
+    print("Example 3: ICRA Authors + AI Evaluation (Humanoid Robotics Prioritization)")
     print("=" * 80)
 
     orchestrator = SourcingOrchestrator(config_file="config.yaml")
 
-    # Define Tesla Optimus job requirements
+    # Define Humanoid Robotics job requirements
     job_requirements = {
-        "title": "Robotics ML Engineer - Tesla Optimus",
-        "team": "Tesla Optimus (Humanoid Robot)",
+        "title": "Robotics ML Engineer - Humanoid Robotics",
+        "team": "Humanoid Robotics Team",
         "required_skills": [
             "Foundation Models",
             "End-to-End Learning",
@@ -105,7 +105,7 @@ def example_icra_with_ai_evaluation():
         "seniority_level": "Senior / Staff",
         "min_experience_years": 3,
         "description": """
-        We're looking for researchers and engineers to build foundation models for Tesla Optimus,
+        We're looking for researchers and engineers to build foundation models for Humanoid Robotics,
         our humanoid robot. You'll work on end-to-end learning systems that enable Optimus to
         perform complex manipulation tasks in real-world environments.
 
@@ -143,7 +143,7 @@ def example_icra_with_ai_evaluation():
             evaluation = orchestrator.ai_evaluator.evaluate_candidate(
                 candidate_profile=candidate,
                 job_requirements=job_requirements,
-                context="ICRA author with robotics expertise - priority candidate for Tesla Optimus"
+                context="ICRA author with robotics expertise - priority candidate for Humanoid Robotics"
             )
             evaluations.append(evaluation)
 
@@ -225,12 +225,12 @@ def example_export_icra_results():
 def example_quick_icra_scan():
     """Example 5: Quick ICRA scan for specific topics."""
     print("\n" + "=" * 80)
-    print("Example 5: Quick ICRA Scan - Tesla Optimus Relevant Topics")
+    print("Example 5: Quick ICRA Scan - Humanoid Robotics Relevant Topics")
     print("=" * 80)
 
     agent = SourcingAgent(config_file="config.yaml")
 
-    # Topics relevant to Tesla Optimus
+    # Topics relevant to Humanoid Robotics
     optimus_topics = [
         ("foundation models", 2025),
         ("end-to-end learning", 2025),
@@ -304,7 +304,7 @@ def example_generate_hm_summary():
         output_file = agent.generate_hm_summary(
             candidates=unique_list,
             job_title="Robotics ML Engineer - Core Autonomy",
-            team_name="Core Autonomy / Tesla Optimus",
+            team_name="Core Autonomy / Humanoid Robotics",
             output_file="HM_Summary_Example.md",
             top_n=3
         )
@@ -333,7 +333,7 @@ def example_generate_hm_summary():
 
 if __name__ == "__main__":
     print("\n" + "=" * 80)
-    print("🤖 ICRA Author Search for Tesla Optimus Recruitment")
+    print("🤖 ICRA Author Search for Humanoid Robotics Recruitment")
     print("=" * 80)
     print("\nThis script demonstrates how to find ICRA authors working on:")
     print("  • Foundation Models for Robotics")
