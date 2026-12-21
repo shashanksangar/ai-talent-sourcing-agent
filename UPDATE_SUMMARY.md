@@ -93,11 +93,11 @@ Example:
 **Most Recent ICRA Paper:**
 *"Foundation Models for Robot Manipulation"* (ICRA 2025)
 
-**Why This Candidate Fits Core Autonomy / Tesla Optimus:**
+**Why This Candidate Fits Core Autonomy / Humanoid Robotics:**
 Dr. Jane Smith has a strong track record in robotics research with
 5 publications at ICRA (most recently 2025), demonstrating proven
 expertise in cutting-edge robotic systems relevant to Core Autonomy /
-Tesla Optimus. Their work on foundation models and end-to-end learning
+Humanoid Robotics. Their work on foundation models and end-to-end learning
 aligns perfectly with our goals of building scalable, generalizable
 robotic systems for humanoid manipulation tasks.
 ```
@@ -148,7 +148,7 @@ authors = agent.find_icra_authors("foundation models", year=2025)
 agent.generate_hm_summary(
     candidates=authors,
     job_title="Robotics ML Engineer - Core Autonomy",
-    team_name="Core Autonomy / Tesla Optimus",
+    team_name="Core Autonomy / Humanoid Robotics",
     output_file="HM_Summary.md",
     top_n=3
 )
@@ -315,7 +315,7 @@ The 2-sentence fit summary is auto-generated based on:
 - **Multiple ICRA papers** → "strong track record"
 - **Single ICRA paper** → "brings expertise demonstrated through"
 - **Recent year** → "most recently 2025"
-- **Relevant team** → "relevant to Core Autonomy / Tesla Optimus"
+- **Relevant team** → "relevant to Core Autonomy / Humanoid Robotics"
 
 ### Sentence 2: Technical Alignment
 Analyzes paper title keywords:
@@ -330,7 +330,7 @@ Analyzes paper title keywords:
 Dr. Jane Smith has a strong track record in robotics research
 with 5 publications at ICRA (most recently 2025), demonstrating
 proven expertise in cutting-edge robotic systems relevant to
-Core Autonomy / Tesla Optimus. Their work on foundation models
+Core Autonomy / Humanoid Robotics. Their work on foundation models
 and end-to-end learning aligns perfectly with our goals of
 building scalable, generalizable robotic systems for humanoid
 manipulation tasks.
