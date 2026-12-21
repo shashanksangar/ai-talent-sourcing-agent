@@ -33,7 +33,7 @@ def example_sourcing_pipeline():
     # Define the job we're hiring for
     job_requirements = {
         "title": "AI Engineer, Computer Vision & Robotics",
-        "team": "Tesla Autopilot Vision",
+        "team": "Autonomy Vision",
         "domain": "Computer Vision",
         "seniority_level": "Senior",
         "min_experience_years": 4,
