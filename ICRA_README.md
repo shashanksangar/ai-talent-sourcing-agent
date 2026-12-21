@@ -8,7 +8,7 @@ This feature helps you identify top robotics talent by:
 - Searching ArXiv for papers published at ICRA
 - Filtering by research areas (Foundation Models, End-to-End Learning, etc.)
 - Filtering by specific ICRA years (e.g., ICRA 2025, ICRA 2024)
-- Prioritizing ICRA authors in AI evaluation for Tesla Optimus roles
+- Prioritizing ICRA authors in AI evaluation for Humanoid Robotics roles
 
 ## 🚀 Quick Start
 
@@ -83,9 +83,9 @@ from src.orchestrator import SourcingOrchestrator
 
 orchestrator = SourcingOrchestrator()
 
-# Define job for Tesla Optimus
+# Define job for Humanoid Robotics
 job_requirements = {
-    "title": "Robotics ML Engineer - Tesla Optimus",
+    "title": "Robotics ML Engineer - Humanoid Robotics",
     "required_skills": [
         "Foundation Models",
         "End-to-End Learning",
@@ -162,7 +162,7 @@ This ensures ICRA authors are ranked higher for robotics roles.
 }
 ```
 
-## 🎯 Use Cases for Tesla Optimus
+## 🎯 Use Cases for Humanoid Robotics
 
 ### 1. Find Foundation Model Experts
 
@@ -235,7 +235,7 @@ authors = agent.find_icra_authors("foundation models", year=2025)
 agent.generate_hm_summary(
     candidates=authors,
     job_title="Robotics ML Engineer - Core Autonomy",
-    team_name="Core Autonomy / Tesla Optimus",
+    team_name="Core Autonomy / Humanoid Robotics",
     output_file="HM_Summary.md",
     top_n=3
 )
