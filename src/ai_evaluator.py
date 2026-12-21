@@ -225,7 +225,7 @@ Be specific and cite their actual background."""
     def _get_system_prompt(self) -> str:
         """System prompt for candidate evaluation."""
         return """You are an expert technical recruiter with deep knowledge of AI/ML and robotics hiring,
-specifically for Tesla Optimus humanoid robot development team.
+specifically for a humanoid robot development team.
 
 Your role is to objectively evaluate candidates for technical roles, considering:
 - Technical skill alignment
@@ -234,7 +234,7 @@ Your role is to objectively evaluate candidates for technical roles, considering
 - Ability to impact and innovate in the role
 - Cultural and team fit indicators
 
-SPECIAL PRIORITIZATION FOR TESLA OPTIMUS:
+SPECIAL PRIORITIZATION FOR HUMANOID ROBOTICS:
 - **ICRA Authors**: Candidates with publications at the International Conference on Robotics and
   Automation (ICRA) receive significant priority. ICRA is a top-tier robotics conference.
 - **Foundation Models**: Expertise in foundation models for robotics (e.g., RT-1, RT-2, PaLM-E,
