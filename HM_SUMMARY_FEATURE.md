@@ -63,7 +63,7 @@ authors = agent.find_icra_authors("foundation models", year=2025)
 agent.generate_hm_summary(
     candidates=authors,
     job_title="Robotics ML Engineer - Core Autonomy",
-    team_name="Core Autonomy / Tesla Optimus",
+    team_name="Core Autonomy / Humanoid Robotics",
     output_file="HM_Summary.md",
     top_n=3  # Top 3 candidates
 )
@@ -77,7 +77,7 @@ agent.generate_hm_summary(
 
 ```markdown
 # Hiring Manager Summary
-## Robotics ML Engineer - Core Autonomy - Core Autonomy / Tesla Optimus
+## Robotics ML Engineer - Core Autonomy - Core Autonomy / Humanoid Robotics
 
 **Generated:** March 12, 2026 at 01:30 PM
 **Total Candidates Reviewed:** 15
@@ -94,10 +94,10 @@ agent.generate_hm_summary(
 **Most Recent ICRA Paper:**
 *"Foundation Models for Generalizable Robot Manipulation"* (ICRA 2025)
 
-**Why This Candidate Fits Core Autonomy / Tesla Optimus:**
+**Why This Candidate Fits Core Autonomy / Humanoid Robotics:**
 Dr. Jane Smith has a strong track record in robotics research with 5 publications
 at ICRA (most recently 2025), demonstrating proven expertise in cutting-edge
-robotic systems relevant to Core Autonomy / Tesla Optimus. Their work on
+robotic systems relevant to Core Autonomy / Humanoid Robotics. Their work on
 foundation models and end-to-end learning aligns perfectly with our goals of
 building scalable, generalizable robotic systems for humanoid manipulation tasks.
 
@@ -122,7 +122,7 @@ building scalable, generalizable robotic systems for humanoid manipulation tasks
 Hi [HM Name],
 
 I wanted to share some exciting findings from our latest sourcing effort for the
-**Robotics ML Engineer - Core Autonomy** position on the **Core Autonomy / Tesla Optimus** team.
+**Robotics ML Engineer - Core Autonomy** position on the **Core Autonomy / Humanoid Robotics** team.
 
 I've identified **3 exceptional candidates** who have published at **ICRA (International
 Conference on Robotics and Automation)**, one of the premier robotics conferences.
@@ -143,7 +143,7 @@ demonstrating both depth and currency in cutting-edge robotics research.
 - ✅ **Proven Research Track Record:** All have published at ICRA, validating their
      expertise through peer review at a top-tier conference
 - ✅ **Relevant Expertise:** Their work spans foundation models, end-to-end learning,
-     and robotic manipulation—directly aligned with our Core Autonomy / Tesla Optimus roadmap
+     and robotic manipulation—directly aligned with our Core Autonomy / Humanoid Robotics roadmap
 - ✅ **Active in Field:** Recent publications (2021-2025) show they're working on
      current problems, not legacy approaches
 - ✅ **Publication + Implementation:** ICRA researchers typically have both theoretical
@@ -317,7 +317,7 @@ For each candidate:
 def generate_hm_summary(
     candidates: list,
     job_title: str = "Robotics ML Engineer - Core Autonomy",
-    team_name: str = "Core Autonomy / Tesla Optimus",
+    team_name: str = "Core Autonomy / Humanoid Robotics",
     output_file: str = "HM_Summary.md",
     top_n: int = 3
 ) -> str
@@ -377,7 +377,7 @@ agent.generate_hm_summary(authors, output_file="summary.md")
 agent.generate_hm_summary(
     authors,
     job_title="ML Engineer II - Robotics",
-    team_name="Tesla Bot - Core Autonomy"
+    team_name="Humanoid Robotics - Core Autonomy"
 )
 ```
 
