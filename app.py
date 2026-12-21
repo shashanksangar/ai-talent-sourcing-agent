@@ -177,7 +177,7 @@ def api_full_pipeline():
                 'platform': cand.get('platform'),
                 'score': 78,
                 'recommendation': 'Recommended',
-                'outreach_context': f"Interested in {job_title} role at Tesla"
+                'outreach_context': f"Interested in {job_title} role on our team"
             }
             evaluations.append(evaluation)
         
