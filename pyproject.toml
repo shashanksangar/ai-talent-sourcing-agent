@@ -7,7 +7,7 @@ name = "ai-talent-sourcing-agent"
 version = "0.1.0"
 description = "An agentic AI tool for automating candidate sourcing in recruiting"
 authors = [
-    {name = "Shashank Sangar", email = "ssangar@tesla.com"},
+    {name = "Shashank Sangar", email = "shashank.sangar@gmail.com"},
 ]
 dependencies = [
     "anthropic",
