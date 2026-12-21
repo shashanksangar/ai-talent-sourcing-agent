@@ -316,7 +316,7 @@ class SourcingAgent:
         self,
         candidates: list,
         job_title: str = "Robotics ML Engineer - Core Autonomy",
-        team_name: str = "Core Autonomy / Tesla Optimus",
+        team_name: str = "Core Autonomy / Humanoid Robotics",
         output_file: str = "HM_Summary.md",
         top_n: int = 3
     ):
