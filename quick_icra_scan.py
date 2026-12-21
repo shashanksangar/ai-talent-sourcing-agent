@@ -11,7 +11,7 @@ import json
 
 
 def main():
-    print("🔍 ICRA 2025 Author Scan for Tesla Optimus")
+    print("🔍 ICRA 2025 Author Scan for Humanoid Robotics")
     print("=" * 60)
 
     # Initialize agent
@@ -74,7 +74,7 @@ def main():
     agent.generate_hm_summary(
         candidates=unique_list,
         job_title="Robotics ML Engineer - Core Autonomy",
-        team_name="Core Autonomy / Tesla Optimus",
+        team_name="Core Autonomy / Humanoid Robotics",
         output_file="HM_Summary.md",
         top_n=3
     )
