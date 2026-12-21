@@ -85,7 +85,7 @@ def main():
     output_file = agent.generate_hm_summary(
         candidates=unique_list,
         job_title="Robotics ML Engineer - Core Autonomy",
-        team_name="Core Autonomy / Tesla Optimus",
+        team_name="Core Autonomy / Humanoid Robotics",
         output_file="HM_Summary.md",
         top_n=3
     )
